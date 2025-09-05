@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>parent children</title>
+    <style>
+            .b{
+                width: 400px;
+                height: 400px;
+                background: #a8a9a9;
+                margin:auto;
+                /* if any case parent wants to return our parent inany corneragai we can apply positin reletive */
+                position:relative;
+
+            }
+           .c{
+            height:100px;
+            width:100px;
+            /* margin:auto; */
+            /* position absolute also seperate the children from parent  */
+            position: absolute;
+            /* top:0px;
+            left:0px; */
+           }
+            .b1{
+                background: blue;
+                top:0px;
+                left:0px;
+                border-top-right-radius: 100px;
+            }
+            .b2{
+                background: yellow;
+                top:0px;
+                right:0px;
+                border-top-left-radius: 100px;
+            }
+            .b3{
+                background: purple;
+                bottom:0px;
+                right:0px;
+                border-bottom-left-radius: 100px;
+            }
+            .b4{
+                background: green;
+                bottom:0px;
+                left:0px;
+                border-bottom-right-radius: 100px;
+
+            }
+    </style>
+</head>
+<body>
+    <div class="b">
+        <div class="c b1"></div>
+        <div class="c b2"></div>
+        <div class="c b3"></div>
+        <div class="c b4"></div>
+    </div>
+</body>
+</html>
